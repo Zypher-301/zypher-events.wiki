@@ -5,7 +5,7 @@
 
 # CRC Cards:
 
-## Enterant
+### Enterant
 | Responsibilities                                                                                  | Collaborators               |
 |---------------------------------------------------------------------------------------------------|-----------------------------|
 | Join & leave waiting lists for events                                                             | Event                       |
