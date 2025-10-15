@@ -78,3 +78,28 @@
 | Responsibilities                                                                                  | Collaborators                         |
 |---------------------------------------------------------------------------------------------------|---------------------------------------|
 | Store notifications with timestamps to be viewed by Administrators                                | Notifications, Administrators         |
+
+# Meeting Logs
+
+## Meeting one
+Attendance
+- [x] Arunavo
+- [x] Aaron
+- [x] Britney
+- [x] Elliot
+- [ ] Noordeep
+- [x] Tom
+Takeaways:
+ - Try to get planning done sooner than later, more time to code!
+ - Turn user stories into GitHub issues (everyone do their part)
+ - Elliot doing CRC cards, others please review and give feedback
+
+## Meeting two
+Attendance
+- [ ] Arunavo
+- [ ] Aaron
+- [ ] Britney
+- [ ] Elliot
+- [ ] Noordeep
+- [ ] Tom
+Takeaways:
