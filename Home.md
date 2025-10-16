@@ -21,11 +21,11 @@ Takeaways:
 ## Meeting two
 
 Attendance
-- [ ] Arunavo
-- [ ] Aaron
-- [ ] Britney
-- [ ] Elliot
-- [ ] Noordeep
-- [ ] Tom
+- [x] Arunavo
+- [x] Aaron
+- [x] Britney
+- [x] Elliot
+- [x] Noordeep (Left Early)
+- [x] Tom
 
 Takeaways:
