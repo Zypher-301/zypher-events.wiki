@@ -29,3 +29,4 @@ Attendance
 - [x] Tom
 
 Takeaways:
+- Britney is doing the remaining User Stories
