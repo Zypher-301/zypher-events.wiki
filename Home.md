@@ -19,6 +19,7 @@ Takeaways:
  - Elliot doing CRC cards, others please review and give feedback
 
 ## Meeting two
+
 Attendance
 - [ ] Arunavo
 - [ ] Aaron
@@ -26,4 +27,5 @@ Attendance
 - [ ] Elliot
 - [ ] Noordeep
 - [ ] Tom
+
 Takeaways:
