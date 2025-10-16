@@ -29,4 +29,9 @@ Attendance
 - [x] Tom
 
 Takeaways:
-- Britney and Tom are doing the remaining User Stories
+- Make sure that we are committing to what we are going to do at the end of each meeting. (Stay until the end!!)
+
+- Britney and Tom are doing the remaining User Stories (Then helping label UI once they are done)
+- Elliot and Aaron are taking drawing mockups of UI and digitizing them in Draw.io DONE BY THE END OF FRIDAY!!!
+- Britney, Tom, Arunavo, Noor, doing storyboarding and adding user stories to UI
+- Tom will create a milestone and get the 23 issues in.
