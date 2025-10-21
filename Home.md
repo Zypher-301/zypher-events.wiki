@@ -1,7 +1,8 @@
 # Welcome to the zypher-events wiki!
 
-- Storyboard images here
-- UI Mock-ups here
+## User Interface
+<img alt="Events UI Planning-Page-1 drawio" src="https://github.com/user-attachments/assets/34eb08df-e460-4610-8c43-0ca51f36771e" />
+
 
 # Meeting Logs
 
