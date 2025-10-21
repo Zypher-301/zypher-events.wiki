@@ -1,11 +1,10 @@
 # Welcome to the zypher-events wiki!
 
 ## User Interface
-<img alt="Events UI Planning-Page-1 drawio (1)" src="https://github.com/user-attachments/assets/5ab2797c-c293-404d-86f3-38225ac1fe20" />
-
 <img alt="Events UI Planning-Page-1 drawio" src="https://github.com/user-attachments/assets/34eb08df-e460-4610-8c43-0ca51f36771e" />
 
 ## Storyboard Sequences
+<img alt="Storyboard drawio" src="https://github.com/user-attachments/assets/142bd8b0-9593-4d9d-960a-2b62dea7fecc" />
 
 
 # Meeting Logs
