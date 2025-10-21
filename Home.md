@@ -10,6 +10,7 @@ Attendance
 - [x] Elliot
 - [ ] Noordeep
 - [x] Tom
+
 Takeaways:
  - Try to get planning done sooner than later, more time to code!
  - Turn user stories into GitHub issues (everyone do their part)
