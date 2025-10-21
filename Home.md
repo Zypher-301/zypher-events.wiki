@@ -4,7 +4,7 @@
 <img alt="User Interface Mockups" src="https://github.com/user-attachments/assets/76d96cd5-33a8-43e5-b265-2f4cec5b26ea" />
 
 ## Storyboard Sequences
-<img alt="Storyboard drawio" src="https://github.com/user-attachments/assets/142bd8b0-9593-4d9d-960a-2b62dea7fecc" />
+<img alt="Storyboard Sequences drawio" src="https://github.com/user-attachments/assets/08df8f96-c8c7-48a6-8ee3-746fcf0a787a" />
 
 
 # Meeting Logs
