@@ -68,26 +68,32 @@ Takeaways:
 - UI testing with firebase, fake database?? In lab notes for this week
 - Database should be first priority!! Everything relies on this.
 
+
 Try to get the database done over the weekend!!
 
 **Stuff we are doing for the following week.**
+
 **XML UI needed:**
+
 **First 2 UI elements & settings page for entrant: Noor**
+
 **All events & Joined Events & Organizer events (Admin and Organizer, two seperate): Brittney**
+
 **Popup XML: Tom**
+
 **Admin stuff: Arunavo**
+
 **Database class working: Elliot & Aaron**
 
+
 User stories in order, just for group discussion
+
 US 01.07.01 [Machine device identified, user can define what role they are]
+
 US 01.02.01 [Provide personal info into database]
+
 US 01.01.03 [See list of events as entrant]
+
 US 01.01.01 [Join waitlist for event]
+
 US 01.01.02 [Leave waitlist for event]
-US 01.05.02
-
-
-
-
-
-
