@@ -28,8 +28,66 @@ Attendance
 
 Takeaways:
 - Make sure that we are committing to what we are going to do at the end of each meeting. (Stay until the end!!)
-
 - Britney and Tom are doing the remaining User Stories (Then helping label UI once they are done)
 - Elliot and Aaron are taking drawing mockups of UI and digitizing them in Draw.io DONE BY THE END OF FRIDAY!!!
 - Britney, Tom, Arunavo, Noor, doing storyboarding and adding user stories to UI
 - Tom will create a milestone and get the 23 issues in.
+
+## Meeting three
+
+Attendance
+- [x] Arunavo
+- [x] Aaron
+- [x] Britney
+- [x] Elliot
+- [x] Noordeep
+- [x] Tom
+
+Takeaways:
+- Feedback for part two will be given next week
+- Deliverables are codebase
+   - Code and UI for every user story completed (acceptance criteria)
+- Everything should be commented with Javadocs (Should be able to read comments and understand everything)
+- Testing
+   - With each merge request, add test cases (UI and otherwise)!!
+   - Dont leave them for the end
+- UML Diagrams
+   - we need those now in the wiki!
+   - representative of current project state
+- Backlog
+   - User stories assigned to people, move from backlog when working on stuff!!
+   - in progress -> PR review -> done
+- Update CRC cards to be more android specific
+- Update Mockups & Storyboard with XML as we make it
+- 2 User stories per week ish!
+- Sprint Planning?
+   - What have you done for the week, what are you planning, what are your blockers
+   - In wiki!
+- Demo of halfway at some point in a lab session. Should be a smooth user experience of what has been implemented.
+
+- UI testing with firebase, fake database?? In lab notes for this week
+- Database should be first priority!! Everything relies on this.
+
+Try to get the database done over the weekend!!
+
+**Stuff we are doing for the following week.**
+**XML UI needed:**
+**First 2 UI elements & settings page for entrant: Noor**
+**All events & Joined Events & Organizer events (Admin and Organizer, two seperate): Brittney**
+**Popup XML: Tom**
+**Admin stuff: Arunavo**
+**Database class working: Elliot & Aaron**
+
+User stories in order, just for group discussion
+US 01.07.01 [Machine device identified, user can define what role they are]
+US 01.02.01 [Provide personal info into database]
+US 01.01.03 [See list of events as entrant]
+US 01.01.01 [Join waitlist for event]
+US 01.01.02 [Leave waitlist for event]
+US 01.05.02
+
+
+
+
+
+
