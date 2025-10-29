@@ -60,6 +60,7 @@
 |---------------------------------------------------------------------------------------------------|---------------------------------------|
 | Allow Entrants to join the waiting list for an event                                              | Entrants, Event                       |
 | Display Event info to Entrants                                                                    | Entrants, Event                       |
+| Allow organizers to download self, displayed to Organizers from Event details                     | Organizer, Event                      |
 
 ### Notification
 | Responsibilities                                                                                  | Collaborators                         |
