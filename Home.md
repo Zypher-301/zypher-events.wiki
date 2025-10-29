@@ -110,7 +110,7 @@ US 01.01.02 [Leave waitlist for event]
 
 **Completed:**
 
-Elliot: Completed objects for database, user types, event, notification. Fixed up things TA suggested in feedback. Started on UML Diagram.
+Elliot: Completed objects for database, user types, event, notification. Fixed up things TA suggested in feedback. Started on UML Diagram and US 01.07.01.
 
 **Planning:**
 
