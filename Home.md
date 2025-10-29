@@ -85,7 +85,6 @@ Try to get the database done over the weekend!!
 
 **Database class working: Elliot & Aaron**
 
-
 User stories in order, just for group discussion
 
 US 01.07.01 [Machine device identified, user can define what role they are]
@@ -97,3 +96,59 @@ US 01.01.03 [See list of events as entrant]
 US 01.01.01 [Join waitlist for event]
 
 US 01.01.02 [Leave waitlist for event]
+
+
+## Meeting Four
+
+Attendance
+- [x] Arunavo
+
+Completed:
+
+Plannning:
+
+Blockers:
+
+- [x] Aaron
+
+Completed:
+
+Plannning:
+
+Blockers:
+
+- [x] Britney
+
+Completed:
+
+Plannning:
+
+Blockers:
+
+- [x] Elliot
+
+Completed:
+
+Plannning:
+
+Blockers:
+
+- [x] Noordeep
+
+Completed:
+
+Plannning:
+
+Blockers:
+
+- [x] Tom
+
+Completed:
+
+Plannning:
+
+Blockers:
+
+
+Takeaways:
+
