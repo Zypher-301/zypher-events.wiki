@@ -48,6 +48,7 @@
 | Manage Entrant/Organizer/Admin information (Who is who, what permissions)                         | Entrant, Organizer, Administrator     |
 | Store Events and associated information                                                           | Events                                |
 | Allow for the changing of data for users with permission                                          | Entrant, Organizer, Admin, Events     |
+| Store notifications with timestamps to be viewed by Administrators                                | Notifications, Administrators         |
 
 ### Lottery
 | Responsibilities                                                                                  | Collaborators                         |
@@ -69,8 +70,3 @@
 | Notify Entrants that they were or were not chosen from the waiting list for an event              | Organizers, Event, Entrants, Lottery  |
 | Abide by entrant settings (only send if notifications enabled for entrant)                        | Entrant                               |
 | Be logged in a log viewable by Administrators                                                     | NotificationLog                       |
-
-### NotificationLog
-| Responsibilities                                                                                  | Collaborators                         |
-|---------------------------------------------------------------------------------------------------|---------------------------------------|
-| Store notifications with timestamps to be viewed by Administrators                                | Notifications, Administrators         |
