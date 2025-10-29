@@ -100,55 +100,24 @@ US 01.01.02 [Leave waitlist for event]
 
 ## Meeting Four
 
-Attendance
+**Attendance**
 - [x] Arunavo
-
-Completed:
-
-Plannning:
-
-Blockers:
-
 - [x] Aaron
-
-Completed:
-
-Plannning:
-
-Blockers:
-
 - [x] Britney
-
-Completed:
-
-Plannning:
-
-Blockers:
-
 - [x] Elliot
-
-Completed:
-
-Plannning:
-
-Blockers:
-
 - [x] Noordeep
-
-Completed:
-
-Plannning:
-
-Blockers:
-
 - [x] Tom
 
-Completed:
+**Completed:**
+Elliot: Completed objects for database, user types, event, notification. Fixed up things TA suggested in feedback. Started on UML Diagram.
 
-Plannning:
+**Planning:**
+Elliot: Continue UML Diagram work, complete user stories assigned to me (US 01.07.01, US 03.04.01, US 03.05.01)
 
-Blockers:
+**Blockers:**
 
-
-Takeaways:
+**Takeaways:**
+4 User Stories per person (3 for Elliot + UML)
+User stories are complete IFF whole process is complete (should be able to get there only from UI. Start to finish) & tests are written (if applicable).
+Only create PR if tests are passing, and code does not error out!!
 
