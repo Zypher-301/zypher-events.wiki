@@ -114,7 +114,7 @@ Elliot: Completed objects for database, user types, event, notification. Fixed u
 
 **Planning:**
 
-Elliot: Continue UML Diagram work, complete user stories assigned to me (US 01.07.01, US 03.04.01, US 03.05.01)
+Elliot: Continue UML Diagram work, complete user stories assigned to me (US 01.07.01, US 01.02.01, US 01.02.02) And check into firebase permissions!
 
 **Blockers:**
 
@@ -126,3 +126,5 @@ User stories are complete IFF whole process is complete (should be able to get t
 
 Only create PR if tests are passing, and code does not error out!!
 
+TA: 
+Attendance mandatory for labs, attendance mandatory for demo.
