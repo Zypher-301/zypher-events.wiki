@@ -119,6 +119,7 @@ Aaron: Set up and implement database tests, added some functionality to existing
 Elliot: Continue UML Diagram work, complete user stories assigned to me (US 01.07.01, US 01.02.01, US 01.02.02) And check into firebase permissions!
 
 Aaron: Complete user stories US 02.01.01, US 02.01.04, US 02.02.01 and US 02.03.01
+
 **Blockers:**
 
 **Takeaways:**
