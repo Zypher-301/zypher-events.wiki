@@ -112,10 +112,13 @@ US 01.01.02 [Leave waitlist for event]
 
 Elliot: Completed objects for database, user types, event, notification. Fixed up things TA suggested in feedback. Started on UML Diagram and US 01.07.01.
 
+Aaron: Set up and implement database tests, added some functionality to existing database classes.
+
 **Planning:**
 
 Elliot: Continue UML Diagram work, complete user stories assigned to me (US 01.07.01, US 01.02.01, US 01.02.02) And check into firebase permissions!
 
+Aaron: Complete user stories US 02.01.01, US 02.01.04, US 02.02.01 and US 02.03.01
 **Blockers:**
 
 **Takeaways:**
