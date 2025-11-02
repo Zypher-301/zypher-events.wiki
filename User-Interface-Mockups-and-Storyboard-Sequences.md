@@ -4,6 +4,6 @@
 ![alt](https://raw.githubusercontent.com/Zypher-301/zypher-events/refs/heads/main/images/Updated%20Mockups.png)
 
 # Storyboard Sequences
-![alt](https://raw.githubusercontent.com/Zypher-301/zypher-events/refs/heads/main/images/Updated_Storyboard.png)
+![alt](https://raw.githubusercontent.com/Zypher-301/zypher-events/refs/heads/main/images/Updated%20Storyboard.png)
 
 
