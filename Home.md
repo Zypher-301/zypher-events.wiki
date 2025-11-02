@@ -120,7 +120,7 @@ Elliot: Continue UML Diagram work, complete user stories assigned to me (US 01.0
 
 Aaron: Complete user stories US 02.01.01, US 02.01.04, US 02.02.01 and US 02.03.01
 
-Arunavo: Complete User Stories: US 01.05.04, US 02.06.01, US 03.01.01, US 03.02.01, US 03.04.01, US 03.05.01
+Arunavo: Completed User Stories: US 03.01.01, US 03.02.01, US 03.04.01, US 03.05.01, US 03.07.01, US 03.08.01. Incomplete: US 01.05.04, US 02.06.01
 
 Tom: Complete user stories US 01.02.03, US 01.02.04, US 01.04.01, and US 01.04.02
 
