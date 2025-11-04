@@ -122,7 +122,7 @@ Aaron: Complete user stories US 02.01.01, US 02.01.04, US 02.02.01 and US 02.03.
 
 Arunavo: Completed User Stories: US 01.05.04, US 01.01.01, US 01.01.02, US 01.01.03, US 03.01.01, US 03.02.01, US 03.04.01, US 03.05.01, US 03.07.01, US 03.08.01.
 
-Tom: Complete user stories US 01.02.03, US 01.02.04, US 01.04.01, and US 01.04.02
+Tom: Complete user stories US 01.02.03, US 01.02.04, US 01.04.01, US 01.04.02, US 02.07.01, US 02.07.02, and US 02.07.03.
 
 **Blockers:**
 
