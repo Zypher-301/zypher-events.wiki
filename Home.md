@@ -108,7 +108,7 @@ US 01.01.02 [Leave waitlist for event]
 - [x] Noordeep
 - [x] Tom
 
-**Completed:**
+### **Completed:**
 
 Elliot: Completed objects for database, user types, event, notification. Fixed up things TA suggested in feedback. Started on UML Diagram and US 01.07.01.
 
@@ -122,7 +122,7 @@ Britney:
 
 Noor:
 
-**Planning:**
+### **Planning:**
 
 Elliot: Continue UML Diagram work, complete user stories assigned to me (US 01.07.01, US 01.02.01, US 01.02.02) And check into firebase permissions!
 
@@ -136,7 +136,7 @@ Britney:
 
 Noor:
 
-**Blockers:**
+### **Blockers:**
 
 Elliot:
 
@@ -150,7 +150,7 @@ Britney:
 
 Noor:
 
-**Takeaways:**
+### **Takeaways:**
 
 4 User Stories per person (3 for Elliot + UML)
 
@@ -172,7 +172,7 @@ Attendance mandatory for labs, attendance mandatory for demo.
 - [x] Tom
 
 
-**Completed:**
+### **Completed:**
 
 Elliot: US 01.02.01, US 01.02.02, US 01.07.01, UML Diagram of code structure for Part 3
 
@@ -186,7 +186,7 @@ Britney:
 
 Noor:
 
-**Planning:**
+### **Planning:**
 
 Elliot: US 01.04.03, US 01.06.01, US 01.06.02, Take a look at Firestore permissions so that we don't expire
 
@@ -200,7 +200,7 @@ Britney:
 
 Noor:
 
-**Blockers:**
+### **Blockers:**
 
 Elliot:
 
@@ -214,5 +214,5 @@ Britney:
 
 Noor:
 
-**Takeaways:**
+### **Takeaways:**
 
