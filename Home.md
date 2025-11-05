@@ -114,6 +114,14 @@ Elliot: Completed objects for database, user types, event, notification. Fixed u
 
 Aaron: Set up and implement database tests, added some functionality to existing database classes.
 
+Arunavo:
+
+Tom:
+
+Britney:
+
+Noor:
+
 **Planning:**
 
 Elliot: Continue UML Diagram work, complete user stories assigned to me (US 01.07.01, US 01.02.01, US 01.02.02) And check into firebase permissions!
@@ -124,7 +132,23 @@ Arunavo: Completed User Stories: US 01.05.04, US 01.01.01, US 01.01.02, US 01.01
 
 Tom: Complete user stories US 01.02.03, US 01.02.04, US 01.04.01, US 01.04.02, US 02.07.01, US 02.07.02, and US 02.07.03.
 
+Britney:
+
+Noor:
+
 **Blockers:**
+
+Elliot:
+
+Aaron:
+
+Arunavo:
+
+Tom:
+
+Britney:
+
+Noor:
 
 **Takeaways:**
 
@@ -136,3 +160,59 @@ Only create PR if tests are passing, and code does not error out!!
 
 TA: 
 Attendance mandatory for labs, attendance mandatory for demo.
+
+## Meeting Five
+
+**Attendance**
+- [x] Arunavo
+- [x] Aaron
+- [x] Britney
+- [x] Elliot
+- [x] Noordeep
+- [x] Tom
+
+
+**Completed:**
+
+Elliot: US 01.02.01, US 01.02.02, US 01.07.01, UML Diagram of code structure for Part 3
+
+Arunavo:
+
+Aaron:
+
+Tom:
+
+Britney:
+
+Noor:
+
+**Planning:**
+
+Elliot: US 01.04.03, US 01.06.01, US 01.06.02, Take a look at Firestore permissions so that we don't expire
+
+Arunavo:
+
+Aaron:
+
+Tom:
+
+Britney:
+
+Noor:
+
+**Blockers:**
+
+Elliot:
+
+Arunavo:
+
+Aaron:
+
+Tom:
+
+Britney:
+
+Noor:
+
+**Takeaways:**
+
