@@ -192,11 +192,11 @@ Elliot: US 01.04.03, US 01.06.01, US 01.06.02, Take a look at Firestore permissi
 
 Arunavo: 2 more US from admin, images stuff
 
-Aaron: US assigned
+Aaron: (Prioritize US 02.02.01 for Tom) US assigned
 
 Tom: New user stories
 
-Britney: assigned user stories for friday
+Britney: (Prioritize US 02.05.02 for Tom) assigned user stories for friday
 
 Noor: User stories for friday
 
