@@ -216,3 +216,8 @@ Noor:
 
 ### **Takeaways:**
 
+**For part 4 (and kinda part 3):**
+
+In short, part 3 deliverables but with sprinkles. Everything is expected to be complete. Address feedback, Maintain source code (Commented!!!!), Javadocs (just in classes, not generated for real) (include bugs in the java doc headers!!!!!), Test Cases for Models and Controllers, UML updated, Product backlog should be updated with progress, running app!!!, Story boards CRC cards Mockups reflect app. Sprint planning updated.
+
+For the Demo of part 4 is in front of everyone (4 min total live presentation). Make sure you can connect to the screen for presentation. The slideshow should exist as a backup.
