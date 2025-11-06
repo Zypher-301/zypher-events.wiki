@@ -176,13 +176,13 @@ Attendance mandatory for labs, attendance mandatory for demo.
 
 Elliot: US 01.02.01, US 01.02.02, US 01.07.01, UML Diagram of code structure for Part 3
 
-Arunavo:
+Arunavo: The user stories planned
 
-Aaron:
+Aaron: code for us02.03.01 but not in main, and checking that registration occurs within window and tests
 
-Tom:
+Tom: Assigned user stories, except for integrating with the rest of code
 
-Britney:
+Britney: US 01.05.05 but not commited to main through PR, 90% done US 02.05.02 in own branch.
 
 Noor:
 
@@ -190,13 +190,13 @@ Noor:
 
 Elliot: US 01.04.03, US 01.06.01, US 01.06.02, Take a look at Firestore permissions so that we don't expire
 
-Arunavo:
+Arunavo: 2 more US from admin, images stuff
 
-Aaron:
+Aaron: US assigned
 
-Tom:
+Tom: New user stories
 
-Britney:
+Britney: assigned user stories for friday
 
 Noor:
 
@@ -204,13 +204,13 @@ Noor:
 
 Elliot:
 
-Arunavo:
+Arunavo: Dates needs fixing
 
 Aaron:
 
-Tom:
+Tom: US 02.05.02 (Britney) and US 02.02.01
 
-Britney:
+Britney: potential merge conflicts
 
 Noor:
 
