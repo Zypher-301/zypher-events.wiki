@@ -174,13 +174,13 @@ Attendance mandatory for labs, attendance mandatory for demo.
 
 ### **Completed:**
 
-Elliot: US 01.02.01, US 01.02.02, US 01.07.01, UML Diagram of code structure for Part 3
+Elliot: Completed and working in Main: US 01.02.01, US 01.02.02, US 01.07.01. UML Diagram of code structure for Part 3
 
-Arunavo: The user stories planned
+Arunavo: Completed and working in Main: All user stories planned
 
 Aaron: code for us02.03.01 but not in main, and checking that registration occurs within window and tests
 
-Tom: Assigned user stories, except for integrating with the rest of code
+Tom: Completed and working in Main: Assigned user stories, except for integrating with the rest of code
 
 Britney: US 01.05.05 but not commited to main through PR, 90% done US 02.05.02 in own branch.
 
