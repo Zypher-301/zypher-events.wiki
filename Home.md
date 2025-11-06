@@ -194,7 +194,7 @@ Arunavo: 2 more US from admin, images stuff
 
 Aaron: (Prioritize US 02.02.01 for Tom) US assigned
 
-Tom: New user stories
+Tom: New user stories, change organizer notification page to fragment (or popup) and implement push notifications to entrants.
 
 Britney: (Prioritize US 02.05.02 for Tom) assigned user stories for friday
 
