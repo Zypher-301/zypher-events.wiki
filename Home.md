@@ -184,7 +184,7 @@ Tom: Assigned user stories, except for integrating with the rest of code
 
 Britney: US 01.05.05 but not commited to main through PR, 90% done US 02.05.02 in own branch.
 
-Noor:
+Noor: US 02.06.01, US 02.06.02 Started work but not in main branch yet
 
 ### **Planning:**
 
@@ -198,7 +198,7 @@ Tom: New user stories
 
 Britney: assigned user stories for friday
 
-Noor:
+Noor: User stories for friday
 
 ### **Blockers:**
 
