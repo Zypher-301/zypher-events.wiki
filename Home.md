@@ -206,7 +206,7 @@ Elliot:
 
 Arunavo: Dates needs fixing
 
-Aaron:
+Aaron: Complete user stories assigned
 
 Tom: US 02.05.02 (Britney) and US 02.02.01 (Aaron)
 
