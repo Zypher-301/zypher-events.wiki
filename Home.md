@@ -246,3 +246,5 @@ Elliot: US 02.06.05, Finish (push) refactor of code to eliminate duplicate objec
 ### **Blockers:**
 
 
+### **Takeaways:**
+
