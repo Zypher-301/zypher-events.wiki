@@ -221,3 +221,28 @@ Noor:
 In short, part 3 deliverables but with sprinkles. Everything is expected to be complete. Address feedback, Maintain source code (Commented!!!!), Javadocs (just in classes, not generated for real) (include bugs in the java doc headers!!!!!), Test Cases for Models and Controllers, UML updated, Product backlog should be updated with progress, running app!!!, Story boards CRC cards Mockups reflect app. Sprint planning updated.
 
 For the Demo of part 4 is in front of everyone (4 min total live presentation). Make sure you can connect to the screen for presentation. The slideshow should exist as a backup.
+
+## Meeting Six
+
+**Attendance**
+- [x] Arunavo
+- [x] Aaron
+- [x] Britney
+- [x] Elliot
+- [ ] Noordeep (Dropped Course)
+- [x] Tom
+
+
+### **Completed:**
+
+Elliot: US 01.01.04, US 01.04.03, US 02.02.02, US 02.02.03
+
+
+### **Planning:**
+
+Elliot: US 02.06.05, Finish (push) refactor of code to eliminate duplicate objects, Fix up phone number optional at sign up, Fix up waitlist Entry in UML, Update UI Mockups and Story Board.
+
+
+### **Blockers:**
+
+
