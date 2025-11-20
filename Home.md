@@ -236,6 +236,7 @@ For the Demo of part 4 is in front of everyone (4 min total live presentation). 
 ### **Completed:**
 
 Elliot: US 01.01.04, US 01.04.03, US 02.02.02, US 02.02.03
+
 Tom: US 01.04.01, US 01.04.02, changed activity to fragment, added notification page.
 
 
