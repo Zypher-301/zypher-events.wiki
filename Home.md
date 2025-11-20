@@ -250,3 +250,4 @@ Tom: US 02.07.01, US 02.07.02, US 02.07.03, push notifictions with Firecloud Mes
 
 ### **Takeaways:**
 
+Marking may be a little more lenient because of Noor dropping out.
