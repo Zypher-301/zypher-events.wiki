@@ -239,13 +239,20 @@ Elliot: US 01.01.04, US 01.04.03, US 02.02.02, US 02.02.03
 
 Tom: US 01.04.01, US 01.04.02, changed activity to fragment, added notification page.
 
+Arunavo: Assigned user stories
+
 
 ### **Planning:**
 
-Elliot: US 02.06.05, Finish (push) refactor of code to eliminate duplicate objects, Fix up phone number optional at sign up, Fix up waitlist Entry in UML, Update UI Mockups and Story Board, Update the halfway point items to reflect what was actually completed.
+Elliot: EVENT DETAILS FRAGMENT! US 02.06.05, Finish (push) refactor of code to eliminate duplicate objects, Fix up phone number optional at sign up, Fix up waitlist Entry in UML, Update UI Mockups and Story Board, Update the halfway point items to reflect what was actually completed.
 
-Tom: US 02.07.01, US 02.07.02, US 02.07.03, push notifictions (local notifications), link up these fragments.
+Tom: US 02.07.01, US 02.07.02, US 02.07.03, push notifictions (local notifications), link up these fragments. US 
 
+Arunavo: two user stories
+
+Aaron: Assigned user stories
+
+Britney: Assigned user stories
 
 ### **Blockers:**
 
