@@ -244,9 +244,9 @@ Arunavo: Assigned user stories
 
 ### **Planning:**
 
-Elliot: EVENT DETAILS FRAGMENT! US 02.06.05, Finish (push) refactor of code to eliminate duplicate objects, Fix up phone number optional at sign up, Fix up waitlist Entry in UML, Update UI Mockups and Story Board, Update the halfway point items to reflect what was actually completed.
+Elliot: EVENT DETAILS FRAGMENT! US 02.06.05, Finish (push) refactor of code to eliminate duplicate objects, Fix up phone number optional at sign up, Fix up waitlist Entry in UML, Update UI Mockups and Story Board
 
-Tom: US 02.07.01, US 02.07.02, US 02.07.03, push notifictions (local notifications), link up these fragments. US 
+Tom: US 02.07.01, US 02.07.02, US 02.07.03, push notifictions (local notifications), link up these fragments. Halfway point correction
 
 Arunavo: two user stories
 
