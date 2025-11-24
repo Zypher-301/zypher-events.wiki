@@ -260,3 +260,29 @@ Britney: Assigned user stories
 ### **Takeaways:**
 
 Marking may be a little more lenient because of Noor dropping out.
+
+
+
+## Meeting Seven
+
+**Attendance**
+- [x] Arunavo
+- [x] Aaron
+- [x] Britney
+- [x] Elliot
+- [ ] Noordeep (Dropped Course)
+- [x] Tom
+
+### **Completed:**
+
+Elliot: Basic event details fragment, pushed the refactor, fixed the optional phone number, added waitlistEntry to UML (and updated UML), update mockups and storyboards (still a few to do once the UI is done), changed lottery from moving to accepted to moving to invited, fixed a couple bugs that tom noticed, US 02.06.05, US 02.06.01 (Was done by Arunavo)
+
+
+
+### **Planning:**
+
+
+### **Blockers:**
+
+
+### **Takeaways:**
