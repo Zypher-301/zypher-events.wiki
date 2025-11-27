@@ -290,6 +290,21 @@ Elliot: Polish the UI, Change the Joined Events fragment to be more useful, Crea
 ### **Takeaways:**
 
 Things to get done:
+
+Demoing next week (Attendance mandatory, tell TA beforehand if there are schedule conflicts) random assignment of time.
+
+1 min setup
+3 mins demo
+1 min teardown and Q/A
+
+10 min break halfway through the demo lab session
+
+Sell / Show off the app
+
 - Update mockups and storyboard in draw.io (just the things that are still drawio elements)
-- Implement more tests
+- **Implement more tests**
 - Create Backup Videos demoing functionality of each user type (needs to be done after UI polishing)
+- poster URL in the event creation and edit menu
+- Return of the Description in add and edit for events!
+- fix navigation error (Tom)
+
