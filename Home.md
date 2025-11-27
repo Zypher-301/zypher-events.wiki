@@ -277,7 +277,7 @@ Marking may be a little more lenient because of Noor dropping out.
 
 Elliot: Basic event details fragment, pushed the refactor, fixed the optional phone number, added waitlistEntry to UML (and updated UML), update mockups and storyboards (still a few to do once the UI is done), changed lottery from moving to accepted to moving to invited, fixed a couple bugs that tom noticed, US 02.06.05, US 02.06.01 (Was done by Arunavo)
 
-
+Tom: Completed local notifications using a foreground notification service of different priority levels (NotificationService and NotificationHelper). User stories for Organizer to send custom notifications to selected entrant group using the NotificationService (Including new xml, preset template notification message). User story that allows the organizer to cancel invited entrants (also sending a notification to alert the canceled entrants).
 
 ### **Planning:**
 
