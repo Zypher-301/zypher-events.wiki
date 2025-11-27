@@ -281,7 +281,7 @@ Tom: Completed local notifications using a foreground notification service of di
 
 ### **Planning:**
 
-Elliot: Polish the UI, Change the Joined Events fragment to be more useful, update the joined events fragment in mockups and storyboarding, add event details page, Create dummy data and APKs for demoing
+Elliot: Polish the UI, Change the Joined Events fragment to be more useful, update the joined events fragment in mockups and storyboarding, add event details page in mockups and storyboard, Create dummy data and APKs for demoing
 
 Tom: change the storyboarding and mockups in drawio for notifications, navigation error
 
