@@ -281,8 +281,15 @@ Elliot: Basic event details fragment, pushed the refactor, fixed the optional ph
 
 ### **Planning:**
 
+Elliot: Polish the UI, Change the Joined Events fragment to be more useful, Create dummy data and APKs for demoing
+
 
 ### **Blockers:**
 
 
 ### **Takeaways:**
+
+Things to get done:
+- Update mockups and storyboard in draw.io (just the things that are still drawio elements)
+- Implement more tests
+- Create Backup Videos demoing functionality of each user type (needs to be done after UI polishing)
