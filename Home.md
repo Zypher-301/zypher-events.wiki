@@ -281,8 +281,15 @@ Elliot: Basic event details fragment, pushed the refactor, fixed the optional ph
 
 ### **Planning:**
 
-Elliot: Polish the UI, Change the Joined Events fragment to be more useful, Create dummy data and APKs for demoing
+Elliot: Polish the UI, Change the Joined Events fragment to be more useful, update the joined events fragment in mockups and storyboarding, add event details page, Create dummy data and APKs for demoing
 
+Tom: change the storyboarding and mockups in drawio for notifications, navigation error
+
+Arunavo: More testing! Video backups.
+
+Aaron: More testing! Fix conflict
+
+Britney: poster URL in the event creation and edit menu, description in add and edit
 
 ### **Blockers:**
 
@@ -300,11 +307,4 @@ Demoing next week (Attendance mandatory, tell TA beforehand if there are schedul
 10 min break halfway through the demo lab session
 
 Sell / Show off the app
-
-- Update mockups and storyboard in draw.io (just the things that are still drawio elements)
-- **Implement more tests**
-- Create Backup Videos demoing functionality of each user type (needs to be done after UI polishing)
-- poster URL in the event creation and edit menu
-- Return of the Description in add and edit for events!
-- fix navigation error (Tom)
 
